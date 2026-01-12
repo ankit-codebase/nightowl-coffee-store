@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nightowl coffee.in</title>
+  <link rel="stylesheet" href="./output.css">
+</head>
+
+<body class="bg-white">
+
+  <!-- HEADER -->
+ <header id="mainHeader" class="sticky top-0 z-50 bg-white shadow-sm pb-0.5">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+    <div class="flex items-center justify-between py-3.5">
+
+      <!-- BRAND -->
+      <div class="flex-shrink-0 order-2 md:order-1  text-base sm:text-lg lg:text-xl font-bold uppercase tracking-wide">
+        Nightowl Coffee
+      </div>
+
+      <!-- NAVIGATION -->
+      <nav class="order-1 md:order-2" >
+        <ul class="flex items-center gap-6 text-sm font-medium text-gray-800">
+          <li><button id="shopBtn" class="hover:opacity-70">Shop<span>▼</span></button></li>
+          <li class="hidden md:block"><a href="/instant-coffee" class="hover:opacity-70">Instant Coffee</a></li>
+          <li class="hidden md:block"><a href="/bestsellers" class="hover:opacity-70">Bestsellers</a></li>
+          <li class="hidden md:block"><a href="/bulk-orders" class="hover:opacity-70">Bulk Orders</a></li>
+        </ul>
+      </nav>
+
+      <!-- ACTION ICONS -->
+      <div class=" order-3 flex items-center gap-6">
+        <button id="searchBtn" aria-label="Search">
+           <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 -960 960 960"
+    width="24"
+    height="24"
+    fill="currentColor"
+  >
+    <path d="m788.48-81.56-256.95-257.4q-29.31 20.74-70.83 33.4-41.53 12.65-87.09 12.65-120.53 0-204.53-84.03-83.99-84.03-83.99-204.61 0-120.58 84.02-204.49 84.03-83.92 204.61-83.92 120.58 0 204.5 84 83.91 83.99 83.91 204.53 0 46.13-11.93 85.43-11.94 39.3-33.68 69.61l258.39 258.96-86.43 85.87Zm-415.1-334.31q70.24 0 118.02-47.54 47.77-47.55 47.77-117.79 0-70.25-47.77-118.02Q443.62-747 373.38-747q-70.25 0-117.79 47.78-47.55 47.77-47.55 118.02 0 70.24 47.55 117.79 47.54 47.54 117.79 47.54Z"/>
+  </svg>
+        </button>
+
+        <a href="/cart" aria-label="Cart">
+            <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 -960 960 960"
+    width="24"
+    height="24"
+    fill="currentColor"
+  >
+    <path d="M434.17-608.48v-121.43H312.74v-96.96h121.43V-948.3h96.96v121.43h121.44v96.96H531.13v121.43h-96.96ZM270.93-58.3q-36.98 0-63.15-26.25t-26.17-63.11q0-36.86 26.25-62.95 26.25-26.09 63.11-26.09t62.94 26.17Q360-184.37 360-147.62q0 36.97-26.16 63.14-26.17 26.18-62.91 26.18Zm414.37 0q-36.87 0-62.95-26.25-26.09-26.25-26.09-63.11t26.17-62.95q26.16-26.09 62.9-26.09 37.15 0 62.95 26.17 25.81 26.16 25.81 62.91 0 36.97-25.97 63.14Q722.16-58.3 685.3-58.3ZM7.96-794.39V-908.3h158.78l172.09 361.86h281.19l156.07-280.43H907.7L715.65-482.78q-13.13 23.56-35.61 37.63-22.49 14.06-49.78 14.06H329.87l-31.43 56h484.13v113.92H269.65q-55.82 0-83.52-47.26-27.7-47.27-1-96.96L234.57-496 95.09-794.39H7.96Z"/>
+  </svg>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- DESKTOP SHOP MENU -->
+<div
+  id="desktopShopMenu"
+  class="absolute left-0 top-full hidden w-full bg-white shadow-xl  z-[60]"
+>
+  <div class="max-w-7xl mx-auto px-8 py-6 grid grid-cols-3 gap-8">
+    
+    <!-- COLUMN 1: CATEGORY -->
+    <div>
+      <h4 class="mb-4 text-sm font-semibold text-gray-500">
+        SHOP BY CATEGORY
+      </h4>
+      <a class="block py-2 font-medium hover:text-amber-600">Instant Coffee</a>
+      <a class="block py-2 font-medium hover:text-amber-600">Bestsellers</a>
+      <a class="block py-2 font-medium hover:text-amber-600">Free Coffee Combos</a>
+    </div>
+
+    <!-- COLUMN 2: FEATURED -->
+    <div>
+      <h4 class="mb-4 text-sm font-semibold text-gray-500">
+        FEATURED
+      </h4>
+
+      <a class="flex items-center gap-4 py-3 hover:bg-gray-50 rounded-lg">
+        <img class="h-12 w-12 rounded object-cover" src="./assets/premium-instant_mob.jpg">
+        <div>
+          <p class="font-medium">Premium Instant</p>
+          <p class="text-sm text-gray-500">Nothing like this</p>
+        </div>
+      </a>
+
+      <a class="flex items-center gap-4 py-3 bg-amber-100 rounded-lg">
+        <img class="h-12 w-12 rounded object-cover" src="./assets/xpresso-instant-coffee_mob.jpg">
+        <div>
+          <p class="font-medium">Xpresso</p>
+          <p class="text-sm text-gray-500">Strong coffee</p>
+        </div>
+      </a>
+    </div>
+
+    <!-- COLUMN 3: SPECIALS -->
+    <div>
+      <h4 class="mb-4 text-sm font-semibold text-gray-500">
+        SPECIALS
+      </h4>
+      <a class="block py-2 font-medium hover:text-amber-600">Deal of the Week</a>
+      <a class="block py-2 font-medium hover:text-amber-600">Gift Store</a>
+      <a class="block py-2 font-medium hover:text-amber-600">Bulk Orders</a>
+    </div>
+
+  </div>
+</div>
+
+
+</header>
+
+
+<!-- mobile shop menu -->
+ <section id="mobile-shop-menu" class="hidden ">
+  <!-- image -->
+  <div class="shop-img">
+    <img src="./assets/shop-drop-img.jpg" class="w-full h-45 object-cover">
+  </div>
+<!--category  -->
+  <section class="shop-category bg-amber-50 pb-4">
+    <button id="catergoryBtn" class="flex w-full items-center justify-between text-3xl font-medium pl-6 pt-4 pb-4">
+      <span>Shop by Category</span>
+    </button>
+    <a class="flex w-full items-center justify-between text-3xl font-medium pl-6 pt-4 pb-4">Free Coffee Combos</a>
+     <a class="flex w-full items-center justify-between text-3xl font-medium pl-6 pt-4 pb-4">Bestsellers</a>
+  </section>
+  
+  <!-- feature -->
+  <section class="shop-feature pb-4">
+    <p class="flex w-full items-center justify-between text-lg font-medium pl-6 pt-4 pb-4">FEATURED</p>
+   
+ <a href="/premium-instant" class="flex justify-between items-center gap-4 px-6 pb-4">
+
+      <!-- left part -->
+       <div class="max-w-[60%]">
+       <h3 class="text-xl font-semibold leading-snug">
+        Premium Instant
+       </h3>
+       <p class=" mt-0.5 text-sm text-gray-500 ">You've had it but nothign like this</p>
+    
+    </div>
+
+    <!-- right part -->
+     <div class="h-24 w-24 flex-shrink-0 overflow-hidden rounded-lg">
+      <img src="./assets/premium-instant_mob.jpg" class="h-full w-full object-cover">
+     </div>
+     </a>
+
+    <!-- xpresso -->
+<a
+  href="/premium-instant"
+  class="flex items-center justify-between gap-4 px-6 py-4 bg-amber-300"
+>
+
+  <!-- LEFT TEXT -->
+  <div class="flex flex-col max-w-[65%]">
+    <h3 class="text-xl font-semibold leading-snug">
+      Xpresso: Instant Coffee
+    </h3>
+    <p class="mt-1 text-xs text-gray-500">
+      Warning: Strong coffee
+    </p>
+  </div>
+
+  <!-- RIGHT IMAGE -->
+  <div class="h-24 w-24 flex-shrink-0 overflow-hidden rounded-md">
+    <img
+      src="./assets/xpresso-instant-coffee_mob.jpg"
+      alt="Xpresso Instant Coffee"
+      class="h-full w-full object-cover"
+    />
+  </div>
+
+</a>
+<!-- premix coffee -->
+
+<a
+  href="/premium-instant"
+  class="flex items-center justify-between gap-4 px-6 py-4"
+>
+
+  <!-- LEFT TEXT -->
+  <div class="flex flex-col max-w-[65%]">
+    <h3 class="text-xl font-semibold leading-snug">
+      Premix Coffee
+    </h3>
+    <p class="mt-1 text-xs text-gray-500">
+     your daily cappuccino now with a Free Mug!
+    </p>
+  </div>
+
+  <!-- RIGHT IMAGE -->
+  <div class="h-24 w-24 flex-shrink-0 overflow-hidden rounded-md">
+    <img
+      src="./assets/premix-coffee_mob.jpg"
+      alt="Xpresso Instant Coffee"
+      class="h-full w-full object-cover"
+    />
+  </div>
+
+</a>
+  </section>
+
+
+  <!-- specials -->
+  <section class="shop-special bg-amber-50 pb-4">
+    <p class="flex w-full items-center justify-between text-lg font-medium pl-6 pt-4 pb-4">SPECIALS</p>
+    <!-- first special -->
+     <a
+  href="/Week-Deal"
+  class="flex items-center justify-between gap-4 px-6 py-4">
+<div class="flex flex-col max-w-[65%] ">
+    <h3 class="text-xl font-semibold leading-snug">
+      Deal of the Week
+    </h3>
+    <p class="mt-1 text-xs text-gray-500">
+      Blink and you'll miss it.
+    </p>
+  </div>
+</a>
+    
+
+  <!-- Second special -->
+   <a
+  href="/BestSellers"
+  class="flex items-center justify-between gap-4 px-6 py-4">
+    <div class="flex flex-col max-w-[65%] ">
+    <h3 class="text-xl font-semibold leading-snug">
+      Bestsellers
+    </h3>
+    <p class="mt-1 text-xs text-gray-500">
+     Our most beloved coffees and merchandise!
+    </p>
+  </div>
+</a>
+  <!-- Third special -->
+   <a
+  href="/Week-Deal"
+  class="flex items-center justify-between gap-4 px-6 py-4">
+    <div class="flex flex-col max-w-[65%] ">
+    <h3 class="text-xl font-semibold leading-snug">
+     Gift Store
+    </h3>
+    <p class="mt-1 text-xs text-gray-500">
+      Rekindle Your Love For Coffee
+    </p>
+  </div>
+  </a>
+    
+  </section>
+  <!-- specific -->
+  <section class="shop-specific">
+    <!-- Bulk-orders -->
+    <a href="/Bulk-Orders"
+  class="flex items-center justify-between gap-4 px-6 py-4">
+     <div class="flex flex-col max-w-[65%] ">
+    <h3 class="text-xl font-bold leading-snug">
+     Bulk Orders
+    </h3>
+  </div>
+</a>
+
+<!-- Blog -->
+ <a href="/Blog"
+  class="flex items-center justify-between gap-4 px-6 py-4">
+     <div class="flex flex-col max-w-[65%] ">
+    <h3 class="text-xl font-bold leading-snug">
+    Blog <span class="bg-amber-300 text-sm">New</span>
+    </h3>
+  </div>
+</a>
+
+<a href="/Bulk-Orders"
+  class="flex items-center justify-between gap-4 px-6 py-4">
+     <div class="flex flex-col max-w-[65%] ">
+    <h3 class="text-xl font-bold leading-snug">
+    Compnay & More
+    </h3>
+  </div>
+</a>
+
+<a href="/Bulk-Orders"
+  class="flex items-center justify-between gap-4 px-6 py-4">
+     <div class="flex flex-col max-w-[65%] ">
+    <h3 class="text-xl font-bold leading-snug">
+    About Us
+    </h3>
+  </div>
+</a>
+
+<a href="/Bulk-Orders"
+  class="flex items-center justify-between gap-4 px-6 py-4">
+     <div class="flex flex-col max-w-[65%] ">
+    <h3 class="text-xl font-bold leading-snug">
+    Login
+    </h3>
+  </div>
+</a>
+  </section>
+ </section>
+
+<!-- search section -->
+
+  <div
+  id="searchBar"
+  class="hidden fixed top-0 left-0 w-full bg-white z-50 shadow"
+>
+  <div class="max-w-7xl mx-auto px-6 py-4">
+    <div class="flex items-center gap-4">
+
+      <!-- INPUT -->
+      <input
+        type="text"
+        placeholder="Search..."
+        class="w-full border border-gray-300 px-6 py-3 text-lg outline-none bg-white rounded"
+      />
+
+      <!-- CLOSE BUTTON -->
+      <button id="closeBtn" class="text-2xl">
+        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000">
+          <path d="m336-280-56-56 144-144-144-143 56-56 144 144 143-144 56 56-144 143 144 144-56 56-143-144-144 144Z"/>
+        </svg>
+      </button>
+
+    </div>
+  </div>
+</div>
+
+
+  
+  <!-- npx tailwindcss -i ./input.css -o ./output.css --watch -->
+  <script src="./js/main.js"></script>
+</body>
+</html>
