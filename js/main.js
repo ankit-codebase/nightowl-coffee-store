@@ -1,0 +1,40 @@
+document.addEventListener("DOMContentLoaded",()=>{
+    const track = document.getElementById("sliderTrack");
+    const dots = document.querySelectorAll(".dot");
+
+    if(!track || dots.length === 0) return;
+
+    const slides = track.children;
+    const totalSlides = slides.length;
+    let currentIndex = 0;
+    let interval;
+
+    function goToSlide(index){
+        track.style.transform = `translateX(-${index * 100}%)`;
+
+        dots.forEach((dot,i)=>{
+            dot.classList.toggle("opacity-100", i === index);
+            dot.classList.toggle("opacity-50", i !== index);
+        });
+    }
+
+    function nextSlide(){
+currentIndex = (currentIndex +1) %totalSlides;
+goToSlide(currentIndex)
+    }
+    
+    //Auto slide
+    interval = setInterval(nextSlide,3000);
+
+     // Dot click support
+  dots.forEach((dot, index) => {
+    dot.addEventListener("click", () => {
+      currentIndex = index;
+      goToSlide(currentIndex);
+
+      // reset timer
+      clearInterval(interval);
+      interval = setInterval(nextSlide, 3000);
+    });
+  });
+});

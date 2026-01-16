@@ -1,3 +1,16 @@
 @import "tailwindcss";
 
 
+/* Tailwind v4 custom animation  for infinite scroll */
+@theme {
+  --animate-logo-scroll: logo-scroll 16s linear infinite;
+}
+
+@keyframes logo-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
