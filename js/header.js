@@ -1,39 +1,43 @@
 document.addEventListener("header:loaded", () => {
-  // ===== ELEMENTS =====
   const shopBtn = document.getElementById("shopBtn");
   const arrow = document.getElementById("arrow");
 
-  const desktopShopMenu = document.getElementById("desktopShopMenu");
   const mobileShopMenu = document.getElementById("mobile-shop-menu");
+  const menuCollection = document.getElementById("menuCollection");
+  const mainContent = document.getElementById("mainContent");
 
   const searchBtn = document.getElementById("searchBtn");
   const searchBar = document.getElementById("searchBar");
   const closeBtn = document.getElementById("closeBtn");
   const header = document.getElementById("mainHeader");
 
-  // SAFETY CHECK
-  if (!shopBtn || !arrow) return;
+  // Safety check
+  if (!shopBtn || !arrow || !mobileShopMenu || !menuCollection || !mainContent) return;
+
+  let shopOpen = false;
 
   /* =========================
-     SHOP MENU (DESKTOP + MOBILE)
+     SHOP BUTTON (MOBILE ONLY)
   ========================== */
   shopBtn.addEventListener("click", () => {
-    const isMobile = window.innerWidth < 768;
+    if (window.innerWidth >= 768) return; // mobile only
 
-    if (isMobile) {
-      // MOBILE MENU
-      mobileShopMenu.classList.toggle("hidden");
-      desktopShopMenu.classList.add("hidden");
+    shopOpen = !shopOpen;
 
-      const isOpen = !mobileShopMenu.classList.contains("hidden");
-      arrow.textContent = isOpen ? "▲" : "▼";
+    if (shopOpen) {
+      // OPEN MOBILE SHOP PAGE
+      mobileShopMenu.classList.remove("hidden");
+      menuCollection.classList.add("hidden");
+      mainContent.classList.add("hidden");
+      document.body.classList.add("overflow-hidden");
+      arrow.textContent = "▲";
     } else {
-      // DESKTOP MENU
-      desktopShopMenu.classList.toggle("hidden");
+      // CLOSE MOBILE SHOP PAGE
       mobileShopMenu.classList.add("hidden");
-
-      const isOpen = !desktopShopMenu.classList.contains("hidden");
-      arrow.textContent = isOpen ? "▲" : "▼";
+      menuCollection.classList.remove("hidden");
+      mainContent.classList.remove("hidden");
+      document.body.classList.remove("overflow-hidden");
+      arrow.textContent = "▼";
     }
   });
 
@@ -51,11 +55,16 @@ document.addEventListener("header:loaded", () => {
   });
 
   /* =========================
-     RESET ON RESIZE
+     CLEANUP WHEN LEAVING MOBILE
   ========================== */
   window.addEventListener("resize", () => {
-    mobileShopMenu.classList.add("hidden");
-    desktopShopMenu.classList.add("hidden");
-    arrow.textContent = "▼";
+    if (window.innerWidth >= 768) {
+      shopOpen = false;
+      mobileShopMenu.classList.add("hidden");
+      menuCollection.classList.remove("hidden");
+      mainContent.classList.remove("hidden");
+      document.body.classList.remove("overflow-hidden");
+      arrow.textContent = "▼";
+    }
   });
 });

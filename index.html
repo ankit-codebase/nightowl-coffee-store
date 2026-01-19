@@ -12,11 +12,8 @@
    <!-- HEADER PLACEHOLDER -->
   <div id="header-container"></div>
 
-<!-- PAGE CONTENT -->
-  <main>
-    <!-- homepage content -->
-    <!--Menu collection -->
-     <section class="flex flex-row px-3 py-3 gap-4 overflow-x-auto whitespace-nowrap scroll-smooth ">
+   <!--Menu collection -->
+     <section id="menuCollection" class=" fixed top-19.5 w-full left-0 z-[900] flex flex-row px-3 py-3 gap-4 overflow-x-auto whitespace-nowrap scroll-smooth bg-amber-50">
       <a  href="/bestsellers" class="flex flex-col items-center gap-1 flex-shrink-0" >
         <img src="assets/Gift.jpg" class="h-28 w-28 object-cover overflow-hidden rounded-full">
         <p class="text-sm font-medium">Bestsellers</p>
@@ -73,8 +70,13 @@
       </a>
      </section>
 
+<!-- PAGE CONTENT -->
+  <main id="mainContent" class="pt-[220px]">
+    <!-- homepage content -->
+   
+
      <!-- hero section -->
-     <section class="relative overflow-hidden w-full pt-1">
+     <section class="relative overflow-hidden w-full py-3 ">
   
       <!-- SLIDER TRACK -->
       <div
@@ -119,7 +121,7 @@
     </section>
     
     <!--Third section  -->
-    <section class=" px-3 py-3">
+    <section class=" px-3 py-3 ">
       <div class="grid grid-cols-2 gap-4">
         <div class="h-50 overflow-hidden">
           <img src="assets/sec-31.jpg">
@@ -138,6 +140,8 @@
       
       
     </section>
+
+    
     <!-- Text base infinite scroll -->
      <section class="overflow-hidden w-full py-6 bg-amber-50">
       <div class="relative">
@@ -160,6 +164,375 @@
       </div>
      
      </section>
+
+     <!-- Tap section  Bestsellers--> 
+     <section class="bg-blue-200 py-10">
+
+      <div class="max-w-6xl mx-auto px-4">
+        <!-- taps -->
+       <h2 class=" text-center text-4xl pb-4 font-semibold text-blue-600">BestSellers</h2>
+       <div class="border-b flex justify-center mb-8 gap-8 text-sm font-medium ">
+        <button class="tab-btn active-tab pb-2" data-tab="instant">Instant Coffe</button>
+        <button class="tab-btn pb-2" data-tab="cold">Cold Brew</button>
+        <button class="tab-btn pb-2" data-tab="hot">Hot Brew</button>
+        <button class="tab-btn pb-2" data-tab="merch">Merchandise</button>
+       </div>
+       <!-- instant tap setup cart --> 
+      <!-- instant tab setup cart -->
+       <div class="tab-panel" id="instant" >
+<div class="overflow-x-auto md:overflow-visible">
+  <div class="grid grid-flow-col auto-cols-[50%] sm:auto-cols-[45%] md:grid-flow-row md:grid-cols-3 gap-4 md:gap-6">
+
+    <!-- CARD 1 -->
+    <div class="tab-content bg-white rounded-xl shadow-md overflow-hidden relative">
+      <button class="absolute top-2 right-2 z-10 bg-white text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold">
+        + ADD
+      </button>
+
+      <img src="assets/tap1.jpg" class="w-full h-48 object-cover">
+
+      <div class="p-4 space-y-1">
+        <h3 class="font-semibold text-sm">
+          Instant Coffee Assorted pack of 48
+        </h3>
+        <p class="text-xs text-gray-500">
+          Made with 100% Arabica soluble crystals
+        </p>
+        <span class="font-bold text-sm">₹599</span>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="tab-content bg-white rounded-xl shadow-md overflow-hidden relative">
+      <button class="absolute top-2 right-2 z-10 bg-white text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold">
+        + ADD
+      </button>
+
+      <img src="assets/Filter_Kaapi_FOP_1080x.jpg" class="w-full h-48 object-cover">
+
+      <div class="p-4 space-y-1">
+        <h3 class="font-semibold text-sm">
+          Filter Instant Coffee
+        </h3>
+        <p class="text-xs text-gray-500">
+          Brew the perfect cup of nutty goodness in seconds
+        </p>
+        <span class="font-bold text-sm">₹349</span>
+      </div>
+    </div>
+
+
+    <!--card 3  -->
+
+    <div class="tab-content bg-white rounded-xl shadow-md overflow-hidden relative">
+      <button class="absolute top-2 right-2 z-10 bg-white text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold">
+        + ADD
+      </button>
+
+      <img src="assets/EnamelFOP_1080x.jpg" class="w-full h-48 object-cover">
+
+      <div class="p-4 space-y-1">
+        <h3 class="font-semibold text-sm">
+          Enamel Mug
+        </h3>
+        <p class="text-xs text-gray-500">
+         Share Premium Instant with that special someone in our vibrant 
+         staineless steel Enamel Mugs.
+        </p>
+        <span class="font-bold text-sm">₹349</span>
+      </div>
+    </div>
+
+
+
+
+
+  </div>
+</div>
+       </div>
+
+       <!-- Cold Tab Panel -->
+        <div class="tab-panel hidden" id="cold" >
+<div class="overflow-x-auto md:overflow-visible">
+  <div class="grid grid-flow-col auto-cols-[50%] sm:auto-cols-[45%] md:grid-flow-row md:grid-cols-3 gap-4 md:gap-6">
+
+    <!-- CARD 1 -->
+    <div class="tab-content bg-white rounded-xl shadow-md overflow-hidden relative">
+      <button class="absolute top-2 right-2 z-10 bg-white text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold">
+        + ADD
+      </button>
+
+      <img src="assets/cold1.jpg" class="w-full h-48 object-cover">
+
+      <div class="p-4 space-y-1">
+        <h3 class="font-semibold text-sm">
+          Instant Coffee Assorted pack of 48
+        </h3>
+        <p class="text-xs text-gray-500">
+          Made with 100% Arabica soluble crystals
+        </p>
+        <span class="font-bold text-sm">₹599</span>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="tab-content bg-white rounded-xl shadow-md overflow-hidden relative">
+      <button class="absolute top-2 right-2 z-10 bg-white text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold">
+        + ADD
+      </button>
+
+      <img src="assets/cold2.jpg" class="w-full h-48 object-cover">
+
+      <div class="p-4 space-y-1">
+        <h3 class="font-semibold text-sm">
+          Filter Instant Coffee
+        </h3>
+        <p class="text-xs text-gray-500">
+          Brew the perfect cup of nutty goodness in seconds
+        </p>
+        <span class="font-bold text-sm">₹349</span>
+      </div>
+    </div>
+
+
+    <!--card 3  -->
+
+    <div class="tab-content bg-white rounded-xl shadow-md overflow-hidden relative">
+      <button class="absolute top-2 right-2 z-10 bg-white text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold">
+        + ADD
+      </button>
+
+      <img src="assets/cold3.jpg" class="w-full h-48 object-cover">
+
+      <div class="p-4 space-y-1">
+        <h3 class="font-semibold text-sm">
+          Enamel Mug
+        </h3>
+        <p class="text-xs text-gray-500">
+         Share Premium Instant with that special someone in our vibrant 
+         staineless steel Enamel Mugs.
+        </p>
+        <span class="font-bold text-sm">₹349</span>
+      </div>
+    </div>
+
+
+  </div>
+</div>
+ </div>
+
+ <!-- Hot Brew tab -->
+
+        <div class="tab-panel hidden" id="hot" >
+<div class="overflow-x-auto md:overflow-visible">
+  <div class="grid grid-flow-col auto-cols-[50%] sm:auto-cols-[45%] md:grid-flow-row md:grid-cols-3 gap-4 md:gap-6">
+
+    <!-- CARD 1 -->
+    <div class="tab-content bg-white rounded-xl shadow-md overflow-hidden relative">
+      <button class="absolute top-2 right-2 z-10 bg-white text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold">
+        + ADD
+      </button>
+
+      <img src="assets/hot1.jpg" class="w-full h-48 object-cover">
+
+      <div class="p-4 space-y-1">
+        <h3 class="font-semibold text-sm">
+         Assorted Hot Brew
+        </h3>
+        <p class="text-xs text-gray-500">
+        A collection of our most loved coffees!
+        </p>
+        <span class="font-bold text-sm">₹399</span>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="tab-content bg-white rounded-xl shadow-md overflow-hidden relative">
+      <button class="absolute top-2 right-2 z-10 bg-white text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold">
+        + ADD
+      </button>
+
+      <img src="assets/hot3.jpg" class="w-full h-48 object-cover">
+
+      <div class="p-4 space-y-1">
+        <h3 class="font-semibold text-sm">
+         Hazelnut
+        </h3>
+        <p class="text-xs text-gray-500">
+         Our signature 100% Arabic with nutty hazelnut flavour-our personal favourite.
+        </p>
+        <span class="font-bold text-sm">₹399</span>
+      </div>
+    </div>
+
+
+    <!--card 3  -->
+
+    <div class="tab-content bg-white rounded-xl shadow-md overflow-hidden relative">
+      <button class="absolute top-2 right-2 z-10 bg-white text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold">
+        + ADD
+      </button>
+
+      <img src="assets/hot2.jpg" class="w-full h-48 object-cover">
+
+      <div class="p-4 space-y-1">
+        <h3 class="font-semibold text-sm">
+          Original
+        </h3>
+        <p class="text-xs text-gray-500">
+          100% Arabic Coffee. 
+          A well balanced coffee bag that's ready in 5 minutes.
+        </p>
+        <span class="font-bold text-sm">₹399</span>
+      </div>
+    </div>
+
+
+
+
+
+  </div>
+</div>
+       </div>
+
+
+       <!-- Merchandise tab -->
+ <div class="tab-panel hidden" id="merch" >
+<div class="overflow-x-auto md:overflow-visible">
+  <div class="grid grid-flow-col auto-cols-[50%] sm:auto-cols-[45%] md:grid-flow-row md:grid-cols-3 gap-4 md:gap-6">
+
+    <!-- CARD 1 -->
+    <div class="tab-content bg-white rounded-xl shadow-md overflow-hidden relative">
+      <button class="absolute top-2 right-2 z-10 bg-white text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold">
+        + ADD
+      </button>
+
+      <img src="assets/merch2.jpg" class="w-full h-48 object-cover">
+
+      <div class="p-4 space-y-1">
+        <h3 class="font-semibold text-sm">
+          Instant Coffee Sachets+Tumbler
+        </h3>
+        <p class="text-xs text-gray-500">
+         it's time to sip in style with our ICONIC Tumbler & get new
+         launch surprise as well
+        </p>
+        <span class="font-bold text-sm">₹1276</span>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="tab-content bg-white rounded-xl shadow-md overflow-hidden relative">
+      <button class="absolute top-2 right-2 z-10 bg-white text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold">
+        + ADD
+      </button>
+
+      <img src="assets/merch3.jpg" class="w-full h-48 object-cover">
+
+      <div class="p-4 space-y-1">
+        <h3 class="font-semibold text-sm">
+         The Ground Coffee Mug
+        </h3>
+        <p class="text-xs text-gray-500">
+          Made from leftover coffee grounds. It's more than just mug.
+        </p>
+        <span class="font-bold text-sm">₹449</span>
+      </div>
+    </div>
+
+
+    <!--card 3  -->
+
+    <div class="tab-content bg-white rounded-xl shadow-md overflow-hidden relative">
+      <button class="absolute top-2 right-2 z-10 bg-white text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold">
+        + ADD
+      </button>
+
+      <img src="assets/merch1.jpg" class="w-full h-48 object-cover">
+
+      <div class="p-4 space-y-1">
+        <h3 class="font-semibold text-sm">
+          The Ground Coffee Mug Combo
+        </h3>
+        <p class="text-xs text-gray-500">
+         Made from leftover coffee grounds. It's more than just a mug.
+        </p>
+        <span class="font-bold text-sm">₹849</span>
+      </div>
+    </div>
+</div>
+</div>
+  </div>
+
+  
+  </div>
+
+  <div class="pt-16">
+     <p class="text-xl text-blue-800 leading-snug text-center  tracking-wider">Night Owl is a homegrown <br> 
+        Indian coffee brand.We spend<br>
+         Inordinately long making coffee<br>
+          that is as good as it can be in<br> 
+          every single cup.</p>
+  </div>
+ 
+
+
+          <div class="flex items-center justify-center gap-4 pt-10  mb-6 ">
+  <!-- Left line -->
+  <span class="h-px w-full bg-white"></span>
+
+  <!-- Text -->
+  <h2 class="text-2xl md:text-2xl font-semibold text-blue-900 whitespace-nowrap">
+    Our Products
+  </h2>
+
+  <!-- Right line -->
+  <span class="h-px w-full bg-white"></span>
+</div>
+
+      
+<div class="overflow-hidden relative">
+  <div id="RevproductSlider" class="flex transition-transform duration-500 ease-in-out">
+    <!-- slide 1 -->
+    <div class="min-w-full  flex justify-center">
+  <a href="/menu" >
+      <img src="assets/Menu_round_thumbnail.jpg" class="h-[260px] w-[190px] sm:w-[180px] sm:h-[240px]  md:w-[190px] md:h-[260px] object-cover ">
+    </a>
+    </div>
+
+    <!-- slide 2 -->
+     <div class="min-w-full  flex justify-center">
+  <a href="/menu" >
+      <img src="assets/sec-34.jpg" class="h-[260px] w-[190px] sm:w-[180px] sm:h-[240px]  md:w-[190px] md:h-[260px] object-cover ">
+    </a>
+    </div>
+  
+
+    <!-- slide 3 -->
+     <div class="min-w-full  flex justify-center">
+  <a href="/menu" >
+      <img src="assets/filter-coffee.jpg" class="h-[260px] w-[190px] object-cover sm:w-[180px] sm:h-[240px]  md:w-[190px] md:h-[260px] ">
+    </a>
+    </div>
+  
+    <!-- slide 4 -->
+       
+     <div class="min-w-full  flex justify-center">
+  <a href="/menu" >
+      <img src="assets/xpresso-instant-coffee.jpg" class="h-[260px] w-[190px] sm:w-[180px] sm:h-[240px]  md:w-[190px] md:h-[260px] object-cover ">
+    </a>
+    </div>
+   
+  </div>
+
+
+  <button id="prevBtn" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white px-3 py-1">‹</button>
+<button id="nextBtn" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white px-3 py-1">›</button>
+
+</div>
+
+
+       </section>
 
   </main>
 

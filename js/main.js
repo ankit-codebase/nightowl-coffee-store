@@ -38,3 +38,17 @@ goToSlide(currentIndex)
     });
   });
 });
+
+const tabs = document.querySelectorAll(".tab-btn");
+const Panels = document.querySelectorAll(".tab-panel");
+
+tabs.forEach(tab =>{
+  tab.addEventListener("click",()=>{
+    tabs.forEach(t => t.classList.remove("active-tab"));
+    Panels.forEach(p=> p.classList.add("hidden"));
+
+    tab.classList.add("active-tab");
+    document.getElementById(tab.dataset.tab).classList.remove("hidden")
+  });
+});
+
