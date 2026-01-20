@@ -52,3 +52,31 @@ tabs.forEach(tab =>{
   });
 });
 
+
+const tracker = document.getElementById("RevproductSlider");
+const slider = tracker.children;
+const prevBtn = document.getElementById("prevBtn");
+const nextBtn = document.getElementById("nextBtn");
+
+let index = 0;
+const totalsliders = slider.length;
+let autoslider;
+
+function updateSlider(index){
+  tracker.style.transform = `translateX(-${index*100}%)`;
+}
+
+nextBtn.addEventListener("click", ()=>{
+  index = (index + 1)%totalsliders
+  updateSlider(index);
+});
+
+prevBtn.addEventListener("click", ()=>{
+  index = (index - 1 + totalsliders) % totalsliders
+  updateSlider();
+});
+
+autoslider = setInterval(()=>{
+  index= (index + 1) % totalsliders;
+  updateSlider(index);
+},3000);
