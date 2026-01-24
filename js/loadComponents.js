@@ -26,4 +26,21 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   document.dispatchEvent(new Event("header:loaded"));
   console.log("📢 header:loaded event fired");
+
+//fotter load
+  const footerContainer = document.getElementById("footer");
+
+  if(!footerContainer){
+    console.log("footer container not found on this page");
+    return;
+  }
+
+  try{
+    const res = await fetch("./footer.html");
+    const html = await res.text();
+    footerContainer.innerHTML = html;
+    console.log("✅ Footer HTML injected");
+  }catch(err){
+    console.error("footer load failed", err);
+  }
 });

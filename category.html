@@ -6,15 +6,29 @@
     <title>Category</title>
     <link rel="stylesheet" href="output.css">
 </head>
-<body>
+<body class="pt-20 min-h-screen flex flex-col">
 
-    
-    <h1 id="categoryTitle">Category Page</h1>
+     <!-- HEADER PLACEHOLDER -->
+  <div id="header-container"></div>
 
-    <div id="productList" style="display: grid; grid-template-columns: repeat(3,1fr); gap:5">
+  <main class="flex-grow">
+    <h1 id="categoryTitle" class="font-semibold text-2xl text-center">Category Page</h1>
+ 
+    <div id="productList" style="display: grid; grid-template-columns: repeat(2,1fr); gap: 20px;">
         
-    </div>
+       <button class="absolute top-2 right-2 z-10 bg-white text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold">
+        + ADD
+      </button>
 
+    </div>
+  </main>
+
+   
+
+    <footer id="footer"></footer>
+
+    <script src="./js/loadComponents.js"></script>
+  <script src="./js/header.js"></script>
     <script src="js/products.js"></script>
 <script src="js/category.js"></script>
 

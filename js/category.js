@@ -25,8 +25,16 @@ if(filtered.length === 0){
          <a href="product.html?id=${p.id}">
         <img src="${p.image}" width="150" />
         <h3>${p.name}</h3>
-        <p>₹${p.price}</p>
+        <p>${p.description}</P>
       </a>
+      <div class=" flex items-center justify-between ">
+      <p class=" font-semibold text-lg " >${p.price}</p>
+       <button class="   bg-amber-300 text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold">
+        + ADD
+      </button>
+      </div>
+      
+
         `;
         listE1.appendChild(card);
     });
