@@ -1,6 +1,6 @@
 export default {
   content: [
-    "./index.html",
+    "./*.html",
     "./components/**/*.html",
     "./js/**/*.js"
   ],
@@ -9,4 +9,3 @@ export default {
   },
   plugins: [],
 };
-
