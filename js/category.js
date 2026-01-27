@@ -39,3 +39,17 @@ if(filtered.length === 0){
         listE1.appendChild(card);
     });
 }
+
+
+//Add to cart button test 
+
+listE1.addEventListener("click",(e)=>{
+if(e.target.tagName === "BUTTON"){
+    const productId= e.target.dataset.id;
+
+    const product = products.find(p => p.id == productId);
+    console.log("check button ");
+
+    addToCart(product);
+}
+});

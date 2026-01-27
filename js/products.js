@@ -9,7 +9,9 @@ const products = [
     description:"A well-balanced 100% Arabic instant coffee that's ready in just 5 minutes.",
     rating:4.5,
     review:1250,
-    inStock:true
+    inStock:true,
+    qty:2
+
     },
 
      {
@@ -22,7 +24,8 @@ const products = [
     description:"A well-balanced 100% Arabic instant coffee that's ready in just 5 minutes.",
     rating:4.3,
     review:950,
-    inStock:true
+    inStock:true,
+    qty:2
     },
 
      {
@@ -35,7 +38,8 @@ const products = [
     description:"A well-balanced 100% Arabic instant coffee that's ready in just 5 minutes.",
     rating:4.2,
     review:250,
-    inStock:true
+    inStock:true,
+    qty:1
     }
 
    
