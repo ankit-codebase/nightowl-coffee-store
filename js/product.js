@@ -9,6 +9,17 @@ const product = products.find(p => p.id == id);
 
 console.log("Found product:", product);
 
+//for example
+
+const addBtn = document.getElementById("add-to-cart");
+
+addBtn.addEventListener("click",()=>{
+    addToCart(product);
+})
+
+
+//
+
 if(!product){
     document.body.innerHTML = "<h2>Product not found </h2>";
 }else{

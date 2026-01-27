@@ -29,7 +29,8 @@ if(filtered.length === 0){
       </a>
       <div class=" flex items-center justify-between ">
       <p class=" font-semibold text-lg " >${p.price}</p>
-       <button class="   bg-amber-300 text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold">
+       <button class="   bg-amber-300 text-blue-600 border border-blue-600 px-2 py-1 rounded text-xs font-semibold"
+        data-id="${p.id}">
         + ADD
       </button>
       </div>
