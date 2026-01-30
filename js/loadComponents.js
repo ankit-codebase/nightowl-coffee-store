@@ -24,6 +24,11 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   console.log("✅ Header HTML injected");
 
+  // 🔥 FORCE cart badge update AFTER header exists
+if (typeof updateCartCount === "function") {
+  updateCartCount();
+}
+
   document.dispatchEvent(new Event("header:loaded"));
   console.log("📢 header:loaded event fired");
 
@@ -43,4 +48,9 @@ document.addEventListener("DOMContentLoaded", async () => {
   }catch(err){
     console.error("footer load failed", err);
   }
+
+  console.log("✅ Header HTML injected");
+
+
+
 });

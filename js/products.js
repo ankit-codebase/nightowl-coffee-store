@@ -16,7 +16,7 @@ const products = [
 
      {
          id: 2,
-    name:"Hazelnut Instant coffee",
+    name:"Xpresso strong blend instant coffee",
     price:499,
     category:"bestseller",
     subCategory:"instant",
@@ -30,7 +30,7 @@ const products = [
 
      {
          id: 3,
-    name:"Hazelnut Instant coffee",
+    name:"Assorted hot brew",
     price:499,
     category:"bestseller",
     subCategory:"instant",

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
+    <title>Cart</title>
      <link rel="stylesheet" href="output.css">
 </head>
 <body class="pt-20 min-h-screen flex flex-col">
@@ -11,8 +11,18 @@
   <div id="header-container"></div>
 
     <main>
+       
         <div id="cart-container"></div>
+
+         <div id="cart-summary" class=" px-3 border-t pt-4 text-right flex justify-between">
+           <p id="cart-total" class="font-semibold text-lg" >Total: ₹0 </p>
+           <button id="checkout-btn" class="bg-green-500 text-white px-4 py-2 rounded">Proceed to Buy</button>
+        </div>
+
+
     </main>
+     
+    <script src="js/cartUtils.js"></script>
      <script src="./js/loadComponents.js"></script>
   <script src="./js/header.js"></script>
     <script src="js/cart.js"></script>
