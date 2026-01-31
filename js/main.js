@@ -80,3 +80,4 @@ autoslider = setInterval(()=>{
   index= (index + 1) % totalsliders;
   updateSlider(index);
 },3000);
+

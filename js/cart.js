@@ -49,10 +49,12 @@ cartContainer.addEventListener("click", (e) => {
 
     if (e.target.classList.contains("increase")) {
         product.qty += 1;
+       
     }
 
     if (e.target.classList.contains("decrease")) {
         product.qty -= 1;
+       
 
         if (product.qty <= 0) {
             cart = cart.filter(item => item.id != id);
@@ -60,6 +62,7 @@ cartContainer.addEventListener("click", (e) => {
     }
 
     localStorage.setItem("cart", JSON.stringify(cart));
+    document.dispatchEvent(new Event("cart:updated"));
     renderCart();
 });
 

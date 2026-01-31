@@ -6,12 +6,16 @@
     <title>Product</title>
     <link rel="stylesheet" href="output.css">
 </head>
-<body>
+<body class="pt-20 min-h-screen flex flex-col">
+     <!-- HEADER PLACEHOLDER -->
+   <div id="header-container"></div>
+
     
     <h1>Product Page</h1>
     <div id="productContainer">
-        <h2 id="productName"></h2>
+       
         <img id="productImg" width="250">
+         <h2 id="productName"></h2>
         <p id="productPrice"></p>
         <p id="productDesc"></p>
         <button id="add-to-cart">Add to Cart</button>
@@ -19,6 +23,9 @@
 
     <script src="js/products.js"></script>
     <script src="js/cartUtils.js"></script>
+    <script src="./js/loadComponents.js"></script>
+  <script src="./js/header.js"></script>
+    
 <script src="js/product.js"></script>
 
 </body>

@@ -1,6 +1,6 @@
 // Step 1: Read ID from URL
 const params = new URLSearchParams(window.location.search);
-const id = params.get("id");
+const id = params.get("id");//something buggy
 
 console.log("Product ID from URL:", id);
 
