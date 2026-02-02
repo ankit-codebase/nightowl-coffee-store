@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 if (typeof updateCartCount === "function") {
   updateCartCount();
 }
-
+ window.headerLoaded = true;
   document.dispatchEvent(new Event("header:loaded"));
   console.log("📢 header:loaded event fired");
 
