@@ -423,6 +423,9 @@
   .h-\[75vh\] {
     height: 75vh;
   }
+  .h-\[220px\] {
+    height: 220px;
+  }
   .h-\[260px\] {
     height: 260px;
   }
@@ -1092,6 +1095,11 @@
       height: 240px;
     }
   }
+  .sm\:h-\[260px\] {
+    @media (width >= 40rem) {
+      height: 260px;
+    }
+  }
   .sm\:w-\[180px\] {
     @media (width >= 40rem) {
       width: 180px;
@@ -1130,6 +1138,11 @@
   .md\:h-\[260px\] {
     @media (width >= 48rem) {
       height: 260px;
+    }
+  }
+  .md\:h-\[320px\] {
+    @media (width >= 48rem) {
+      height: 320px;
     }
   }
   .md\:w-\[190px\] {
@@ -1171,6 +1184,11 @@
     @media (width >= 48rem) {
       font-size: var(--text-2xl);
       line-height: var(--tw-leading, var(--text-2xl--line-height));
+    }
+  }
+  .lg\:h-\[400px\] {
+    @media (width >= 64rem) {
+      height: 400px;
     }
   }
   .lg\:px-10 {

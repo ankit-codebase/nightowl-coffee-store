@@ -192,7 +192,7 @@ const products = [
     price:399,
     category:"xpresso",
     subCategory:"coffeegift",
-    image:"assets/xpresso.jpg",
+    image:"assets/xpresso-instant-coffee.jpg",
     description:"Dark roasted to perfection, Xpresso is the coffe of your darkest and boldest Dreams.",
     rating:4.2,
     review:1250,

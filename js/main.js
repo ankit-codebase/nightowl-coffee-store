@@ -2,9 +2,47 @@ document.addEventListener("DOMContentLoaded",()=>{
     const track = document.getElementById("sliderTrack");
     const dots = document.querySelectorAll(".dot");
 
+// hero section slides
+    const slides = [
+  {
+    href: "/hero",
+    img: "assets/Xpresso_hero_updated1.jpg",
+  },
+  {
+ href:"product.html?id=6",
+    img: "assets/Instant_Hero_Mobile2.jpg",
+  },
+  {
+    href: "/hero",
+    img: "assets/Mobile_Matcha_Hero_Banner3.jpg",
+  },
+  {
+    href: "/hero",
+    img: "assets/Instant_Hero_Mobile_4.jpg",
+  },
+  {
+    href: "/hero",
+    img: "assets/Hero_banner_combo_Mobile5.jpg",
+  },
+];
+
+slides.forEach(slide=>{
+const a = document.createElement("a");
+a.href= slide.href;
+a.className = "block min-w-full h-[260px]  md:h-[320px]";
+
+const img = document.createElement("img");
+img.src = slide.img;
+img.className = "w-full h-full object-cover";
+
+a.appendChild(img);
+track.appendChild(a);
+})
+
+
     if(!track || dots.length === 0) return;
 
-    const slides = track.children;
+    const slide = track.children;
     const totalSlides = slides.length;
     let currentIndex = 0;
     let interval;
@@ -38,6 +76,9 @@ goToSlide(currentIndex)
     });
   });
 });
+
+
+
 
 const tabs = document.querySelectorAll(".tab-btn");
 const Panels = document.querySelectorAll(".tab-panel");
