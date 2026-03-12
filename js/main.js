@@ -26,14 +26,17 @@ document.addEventListener("DOMContentLoaded",()=>{
   },
 ];
 
+
+//create slides
 slides.forEach(slide=>{
 const a = document.createElement("a");
 a.href= slide.href;
-a.className = "block min-w-full h-[260px]  md:h-[320px]";
+a.className = "block min-w-full h-full";
 
 const img = document.createElement("img");
 img.src = slide.img;
-img.className = "w-full h-full object-cover";
+img.alt ="Hero Banner";
+img.className = " relative w-full h-full object-cover inset-0";
 
 a.appendChild(img);
 track.appendChild(a);

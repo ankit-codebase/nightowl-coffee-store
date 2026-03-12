@@ -99,6 +99,35 @@ document.addEventListener("header:loaded", () => {
 
   }
 
+  //shope button hide when screen size for laptop 
+
+ function handleScreen() {
+
+  if (!shopBtn || !mobileShopMenu || !mainContent || !arrow) return;
+
+  if (window.innerWidth >= 768) {
+
+    shopBtn.classList.add("hidden");
+    shopOpen = false;
+
+    mobileShopMenu.classList.add("hidden");
+
+    if (menuCollection) {
+      menuCollection.classList.remove("hidden");
+    }
+
+    mainContent.classList.remove("hidden");
+    document.body.classList.remove("overflow-hidden");
+    arrow.textContent = "▼";
+
+  } else {
+    shopBtn.classList.remove("hidden");
+  }
+
+}
+window.addEventListener("resize", handleScreen);
+handleScreen(); // run on load
+
   
 
 });
